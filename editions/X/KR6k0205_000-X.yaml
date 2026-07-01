@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0205/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法界聖凡水陸大齋普利道場性相通論
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1498.xml
+    old_id: X74n1498
+hash: sha256:ec4c9610a1ebcc30f27205e98eb620f44f0b44d98c256214dc06bff53376bfcf

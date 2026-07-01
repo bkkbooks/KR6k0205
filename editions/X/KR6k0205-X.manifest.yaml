@@ -1,0 +1,696 @@
+canonical_identifier: bkk:krp/KR6k0205/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0205/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 法界聖凡水陸大齋普利道場性相通論
+  identifiers:
+    krp: KR6k0205
+    cbeta: X74n1498
+    cbeta_old_id: X74n1498
+    authorityid: CA0003194
+    json_key: X1498
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X74/X74n1498.xml
+    old_id: X74n1498
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0205_000-X.yaml, hash: 'sha256:ec4c9610a1ebcc30f27205e98eb620f44f0b44d98c256214dc06bff53376bfcf'}
+  - {seq: 1, filename: KR6k0205_001-X.yaml, hash: 'sha256:d086455d5b9ebf3235c1cba04ad038ef261d608b05a6448d5a3c096155323133'}
+  - {seq: 2, filename: KR6k0205_002-X.yaml, hash: 'sha256:c242ed9122edef055df41443c597e3de3885922a1bb02dc1fff357060eca69d5'}
+  - {seq: 3, filename: KR6k0205_003-X.yaml, hash: 'sha256:8dd8ca6302b909ec4aca60d9a1eeb5811c3130df48429841c9750c5a2a3b484a'}
+  - {seq: 4, filename: KR6k0205_004-X.yaml, hash: 'sha256:fc817125c3dc33a2797901bc2bbbf5a11b59f16084d6d518fa9073c0b1669e39'}
+  - {seq: 5, filename: KR6k0205_005-X.yaml, hash: 'sha256:2b0038f8cea13cea0d28e5ef0cade9fe555b4d619009623561ffb23a32ff2aa0'}
+  - {seq: 6, filename: KR6k0205_006-X.yaml, hash: 'sha256:59cf5bb06429976578ec2a0b429ac5f414b1feba98b335ec701ddafd05b71020'}
+  - {seq: 7, filename: KR6k0205_007-X.yaml, hash: 'sha256:ce228c70976fde267519c19d04c62b3280b98a149ab018107fcb59ea568dd810'}
+  - {seq: 8, filename: KR6k0205_008-X.yaml, hash: 'sha256:b226f00c9ce655463f5dd4cbac86bed225dd07f6fe30a5ed415c61fbf29653b3'}
+  - {seq: 9, filename: KR6k0205_009-X.yaml, hash: 'sha256:a70fcbd41641fb5014f441e8ed8a885f510b7654f6bfcfeec266df748acc6415'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0205_000-X.markers.yaml, hash: 'sha256:37e454b532b998125990fcde29366f840bfb59e1517416ea9512c86fb476af5b'}
+  - {seq: 1, role: markers, filename: assets/KR6k0205_001-X.markers.yaml, hash: 'sha256:75cf9ae8c1d275393d8b1d5527c940d55bc136d528458256886ec45b5bd398d7'}
+  - {seq: 2, role: markers, filename: assets/KR6k0205_002-X.markers.yaml, hash: 'sha256:74a32e7b04a6be6759d74f67931846759a2571cdbc086f18fb32c1b0ecfad0dc'}
+  - {seq: 3, role: markers, filename: assets/KR6k0205_003-X.markers.yaml, hash: 'sha256:5ef94b01693208107c572af4c4f844c6f52ed7df9e35cafbfb195a996fede989'}
+  - {seq: 4, role: markers, filename: assets/KR6k0205_004-X.markers.yaml, hash: 'sha256:f9ae4b822188a5fb019271fcc40f255faf060840814be32cdc608008f88540c7'}
+  - {seq: 5, role: markers, filename: assets/KR6k0205_005-X.markers.yaml, hash: 'sha256:fef292ec7cf700a6ab0cf0beb325d31d9d43b25f097fc8355f71dda8f0e3510e'}
+  - {seq: 6, role: markers, filename: assets/KR6k0205_006-X.markers.yaml, hash: 'sha256:3845200c22b9b201ff77273429b56527a0caca5c588584a6c48c8f3dcde814d9'}
+  - {seq: 7, role: markers, filename: assets/KR6k0205_007-X.markers.yaml, hash: 'sha256:3b6047f098864d4c59e4498a897fbed121bed39b1c44043bf3b474f404be0e7d'}
+  - {seq: 8, role: markers, filename: assets/KR6k0205_008-X.markers.yaml, hash: 'sha256:9607e03fe1803b3ef47ece46a9e0162d834fc30fb09d7076efdc2a9bda4a9174'}
+  - {seq: 9, role: markers, filename: assets/KR6k0205_009-X.markers.yaml, hash: 'sha256:807511593b533fcf09e1db7cc78718798a1d792a406a855ed7cc0c1950ee0cef'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 8201
+  label: '法界聖凡水陸大齋普利道場性相
+
+    通論卷第一'
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-1
+    span:
+    - body
+    - 65
+    - 65
+  label: 總論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-2
+    span:
+    - body
+    - 422
+    - 422
+  label: 目
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-3
+    span:
+    - body
+    - 741
+    - 741
+  label: 壇圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-4
+    span:
+    - body
+    - 1042
+    - 1042
+  label: 綱要
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-5
+    span:
+    - body
+    - 5088
+    - 5088
+  label: 文稿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-6
+    span:
+    - body
+    - 5090
+    - 5090
+  label: 意旨
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-7
+    span:
+    - body
+    - 5532
+    - 5532
+  label: 榜文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-8
+    span:
+    - body
+    - 5926
+    - 5926
+  label: 獻疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-9
+    span:
+    - body
+    - 6297
+    - 6297
+  label: 請書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-10
+    span:
+    - body
+    - 7031
+    - 7031
+  label: 請使牒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-11
+    span:
+    - body
+    - 7203
+    - 7203
+  label: 赦疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-12
+    span:
+    - body
+    - 7612
+    - 7612
+  label: 赦使牒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-13
+    span:
+    - body
+    - 7769
+    - 7769
+  label: 判牒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-14
+    span:
+    - body
+    - 8035
+    - 8035
+  label: 請書籤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-15
+    span:
+    - body
+    - 8115
+    - 8115
+  label: 使者牒籤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-16
+    span:
+    - body
+    - 8130
+    - 8130
+  label: 赦疏籤
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0205_X_001-mulu-17
+    span:
+    - body
+    - 8181
+    - 8181
+  label: 判官牒籤
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0205_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 5495
+  label: 法界聖凡水陸大齋普利道場性相通論卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0205_X_002-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 結界
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0205_X_002-mulu-2
+    span:
+    - body
+    - 3704
+    - 3704
+  label: 遣使　建旛
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0205_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 5103
+  label: 法界聖凡水陸大齋普利道場性相通論卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0205_X_003-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 請聖　浴聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0205_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 4907
+  label: 法界聖凡水陸大齋普利道場性相通論卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0205_X_004-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 供上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0205_X_004-mulu-2
+    span:
+    - body
+    - 3246
+    - 3246
+  label: 請赦
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0205_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 8360
+  label: 法界聖凡水陸大齋普利道場性相通論卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0205_X_005-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 請下堂　奉浴　說戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0205_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 5390
+  label: 法界聖凡水陸大齋普利道場性相通論卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0205_X_006-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 誦金光明經偈文
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0205_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 5863
+  label: 法界聖凡水水大齋普利道場性相通論卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0205_X_007-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 親祝上下堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0205_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 5711
+  label: 法界聖凡水陸大齋普利道場性相通論卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0205_X_008-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 上下堂通供　結願
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6k0205_X_008-mulu-2
+    span:
+    - body
+    - 4037
+    - 4037
+  label: 送聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 3184
+  label: 法界聖凡水陸大齋普利道場性相通論卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 像式(并讚)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-2
+    span:
+    - body
+    - 13
+    - 13
+  label: 第一席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-3
+    span:
+    - body
+    - 176
+    - 176
+  label: 第二席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-4
+    span:
+    - body
+    - 277
+    - 277
+  label: 第三席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-5
+    span:
+    - body
+    - 354
+    - 354
+  label: 第四席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-6
+    span:
+    - body
+    - 456
+    - 456
+  label: 第五席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-7
+    span:
+    - body
+    - 608
+    - 608
+  label: 第六席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-8
+    span:
+    - body
+    - 677
+    - 677
+  label: 第七席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-9
+    span:
+    - body
+    - 752
+    - 752
+  label: 第八席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-10
+    span:
+    - body
+    - 835
+    - 835
+  label: 第九席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-11
+    span:
+    - body
+    - 925
+    - 925
+  label: 第十席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-12
+    span:
+    - body
+    - 993
+    - 993
+  label: 第十一席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-13
+    span:
+    - body
+    - 1077
+    - 1077
+  label: 第十二席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-14
+    span:
+    - body
+    - 1186
+    - 1186
+  label: 第十三席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-15
+    span:
+    - body
+    - 1278
+    - 1278
+  label: 第十四席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-16
+    span:
+    - body
+    - 1392
+    - 1392
+  label: 第十五席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-17
+    span:
+    - body
+    - 1476
+    - 1476
+  label: 第十六席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-18
+    span:
+    - body
+    - 1548
+    - 1548
+  label: 第十七席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-19
+    span:
+    - body
+    - 1628
+    - 1628
+  label: 第十八席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-20
+    span:
+    - body
+    - 1711
+    - 1711
+  label: 第十九席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-21
+    span:
+    - body
+    - 1782
+    - 1782
+  label: 第二十席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-22
+    span:
+    - body
+    - 1850
+    - 1850
+  label: 第二十一席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-23
+    span:
+    - body
+    - 1980
+    - 1980
+  label: 第二十二席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-24
+    span:
+    - body
+    - 2044
+    - 2044
+  label: 第二十三席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-25
+    span:
+    - body
+    - 2117
+    - 2117
+  label: 第二十四席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-26
+    span:
+    - body
+    - 2210
+    - 2210
+  label: 第二十五席
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-27
+    span:
+    - body
+    - 2272
+    - 2272
+  label: 牌式
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-28
+    span:
+    - body
+    - 2791
+    - 2791
+  label: (附)水陸道場附申文疏式
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6k0205_X_009-mulu-29
+    span:
+    - body
+    - 3008
+    - 3008
+  label: 水陸道場各家附行𦦨口意旨式
+  type: mulu
+  level: 1
+hash: sha256:a6ac7bf003ed2c70eae60a3c368bae209e3b8f9a3531029d2e1f57f2b4fe30d3
